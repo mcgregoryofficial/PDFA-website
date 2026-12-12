@@ -20,7 +20,13 @@ const config: Config = {
       },
       fontFamily: { sans: ['var(--font-sans)'] },
       maxWidth: { content: '74rem' },
-      boxShadow: { card: '0 1px 2px rgb(var(--shadow) / 0.05), 0 8px 24px -12px rgb(var(--shadow) / 0.18)' },
+      boxShadow: {
+        card: '0 1px 2px rgb(var(--shadow) / 0.05), 0 8px 24px -12px rgb(var(--shadow) / 0.18)',
+        lift: '0 2px 6px rgb(var(--shadow) / 0.07), 0 18px 40px -16px rgb(var(--shadow) / 0.28)',
+      },
+      keyframes: {
+        rise: { from: { opacity: '0', transform: 'translateY(10px)' }, to: { opacity: '1', transform: 'none' } },
+      },
     },
   },
   plugins: [],

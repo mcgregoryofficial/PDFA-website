@@ -6,6 +6,7 @@ export const NAV: { href: string; label: string; short?: string }[] = [
   { href: '/research', label: 'Research & Innovation', short: 'Research' },
   { href: '/projects', label: 'Research Projects', short: 'Projects' },
   { href: '/protein-of-the-day', label: 'Protein of the Day', short: 'Protein of the Day' },
+  { href: '/library', label: 'Structure Library', short: 'Library' },
   { href: '/impact', label: 'Our Impact', short: 'Impact' },
   { href: '/collaborations', label: 'Collaborations & Supporters', short: 'Collaborations' },
   { href: '/publications', label: 'Publications & Resources', short: 'Publications' },
@@ -13,4 +14,4 @@ export const NAV: { href: string; label: string; short?: string }[] = [
   { href: '/contact', label: 'Contact Us', short: 'Contact' },
 ];
 
-export const PRIMARY = ['/about', '/research', '/protein-of-the-day', '/collaborations'];
+export const PRIMARY = ['/about', '/research', '/protein-of-the-day', '/library'];

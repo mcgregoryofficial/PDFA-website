@@ -4,6 +4,30 @@ import { useCallback, useEffect, useRef } from 'react';
 
 export type TraceChain = { id: string; xyz: number[] };
 
+/**
+ * Backbone trace straight from PDB text, for structures with no pre-built trace file —
+ * anything opened from the live library rather than the curated collection.
+ */
+export function traceFromPdb(text: string): TraceChain[] {
+  const chains = new Map<string, number[]>();
+  for (const line of text.split('\n')) {
+    if (line.startsWith('ENDMDL')) break;
+    if (!line.startsWith('ATOM')) continue;
+    if (line.slice(12, 16).trim() !== 'CA') continue;
+    const alt = line[16];
+    if (alt !== ' ' && alt !== 'A') continue;
+    const id = line[21];
+    let xyz = chains.get(id);
+    if (!xyz) { xyz = []; chains.set(id, xyz); }
+    xyz.push(
+      parseFloat(line.slice(30, 38)),
+      parseFloat(line.slice(38, 46)),
+      parseFloat(line.slice(46, 54)),
+    );
+  }
+  return [...chains].filter(([, xyz]) => xyz.length >= 6).map(([id, xyz]) => ({ id, xyz }));
+}
+
 const PALETTE = ['#e08e34', '#2f93b8', '#34b185', '#9a6bd0', '#d4556a', '#7b8794'];
 
 /**

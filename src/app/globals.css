@@ -67,16 +67,23 @@ body {
   .lede { @apply text-[1.02rem] leading-relaxed text-sand/70 sm:text-[1.14rem]; }
   .prose-body { @apply text-[0.94rem] leading-[1.68] text-sand/70; }
   .card {
-    @apply rounded-2xl border border-line bg-card p-5 shadow-card transition-colors duration-200;
+    @apply rounded-2xl border border-line bg-card p-5 shadow-card
+           transition-[transform,box-shadow,border-color] duration-300;
   }
-  a.card:hover, .card-hover:hover { @apply border-line-2; }
+  a.card:hover, .card-hover:hover { @apply border-line-2 shadow-lift; }
   .eyebrow { @apply text-[10.5px] font-semibold uppercase tracking-[0.2em] text-sky; }
   .btn {
     @apply inline-flex items-center justify-center gap-2 rounded-full px-[1.15rem] py-[0.62rem]
            text-[0.86rem] font-medium transition-colors duration-200;
   }
-  .btn-primary { @apply btn bg-clay text-white hover:bg-clay-600; }
-  .btn-ghost { @apply btn border border-line-2 text-sand hover:bg-hover; }
+  .btn-primary {
+    @apply btn bg-clay text-white shadow-card hover:-translate-y-px hover:bg-clay-600 hover:shadow-lift
+           active:translate-y-0;
+  }
+  .btn-ghost {
+    @apply btn border border-line-2 text-sand hover:-translate-y-px hover:bg-hover hover:shadow-card
+           active:translate-y-0;
+  }
   .link { @apply text-sky underline decoration-sky/30 underline-offset-[3px] hover:decoration-sky; }
   .field {
     @apply w-full rounded-xl border border-line-2 bg-ink-2 px-3.5 py-2.5 text-[0.95rem] text-sand
@@ -89,6 +96,13 @@ body {
 }
 
 .viewer-frame canvas { border-radius: 0.6rem; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes float-in { from { opacity: 0; transform: translateY(18px) scale(.985); } to { opacity: 1; transform: none; } }
+
+/* Links and buttons share one easing so the whole page feels like one object. */
+a, button, input, select, summary { transition-timing-function: cubic-bezier(.22,1,.36,1); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

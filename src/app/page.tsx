@@ -20,7 +20,16 @@ export default function Home() {
         <div className="wrap relative grid items-center gap-10 py-16 sm:py-20 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
           <Reveal>
             <p className="eyebrow">Student-led · Benin City, Nigeria</p>
-            <h1 className="h1 mt-4">
+            <p className="mt-4 flex flex-wrap items-baseline gap-x-2.5 gap-y-1 text-[1.05rem] font-medium tracking-tight sm:text-[1.2rem]">
+              {['Protein', 'Design', 'For', 'Africa'].map((w, i) => (
+                <span key={w} className="inline-flex items-baseline">
+                  <span className="text-clay">{w[0]}</span>
+                  <span className="text-sand/75">{w.slice(1)}</span>
+                  {i < 3 && <span aria-hidden className="ml-2.5 text-sand/25">·</span>}
+                </span>
+              ))}
+            </p>
+            <h1 className="h1 mt-3">
               Designing proteins for the diseases that matter most in Africa.
             </h1>
             <p className="lede mt-5 max-w-xl">{ORG.summary}</p>
@@ -29,8 +38,8 @@ export default function Home() {
               <Link href="/protein-of-the-day" className="btn-primary">
                 Today&rsquo;s protein
               </Link>
-              <Link href="/research" className="btn-ghost">
-                Our research
+              <Link href="/library" className="btn-ghost">
+                Search the PDB
               </Link>
             </div>
           </Reveal>
@@ -49,7 +58,7 @@ export default function Home() {
           {[
             { n: '185 nM', l: 'Measured affinity of a PDFA-designed RBX1 binder, confirmed by BLI across three replicates' },
             { n: '5th of 10', l: 'Its rank by KD among all confirmed binders from 322 competition entries' },
-            { n: `${PROTEINS.length}`, l: `Structures in the Protein of the Day library, across ${diseases} disease areas` },
+            { n: `${PROTEINS.length}`, l: `Curated structures across ${diseases} disease areas, plus live search of the whole Protein Data Bank` },
           ].map((s, i) => (
             <Reveal key={s.n} delay={i * 0.06}>
               <p className="text-3xl font-semibold tracking-tight text-clay sm:text-4xl">{s.n}</p>

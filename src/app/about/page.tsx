@@ -15,13 +15,12 @@ export default function Page() {
       <PageHeader
         eyebrow="About"
         title="A student-led protein design initiative, built in Nigeria"
-        lede={ORG.motto}
+        lede="Protein Design For Africa — two undergraduates at the University of Benin, designing protein binders against the diseases that carry the heaviest burden on this continent."
       />
 
       <section className="wrap grid gap-10 py-12 lg:grid-cols-[1.4fr_1fr] sm:py-16">
         <Reveal>
           <div className="space-y-5">
-            <p className="lede">{ORG.summary}</p>
             <p className="prose-body">
               Computational protein design has reached the point where a small team with modest
               compute can produce a molecule that binds a chosen target. What it still takes to

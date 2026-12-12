@@ -68,31 +68,13 @@ export default function Page() {
       <section className="border-t border-line bg-ink-2">
         <div className="wrap py-12 sm:py-16">
           <Reveal>
-            <h2 className="h2">What a result looks like</h2>
+            <h2 className="h2">Does it work?</h2>
             <p className="prose-body mt-3 max-w-3xl">
-              In the GEM × Adaptyv Bio RBX1 competition, 322 entries were submitted and 10 designs
-              were ultimately confirmed as binders. Three PDFA designs went forward for testing
-              after the competition, in collaboration with STEAMulater. One bound.
-            </p>
-            <div className="mt-6 grid gap-4 sm:grid-cols-3">
-              {[
-                ['185 nM', 'Mean dissociation constant across three BLI replicates (144, 126 and 286 nM)'],
-                ['1 of 3', 'PDFA designs tested that bound the target'],
-                ['5th of 10', 'Rank by KD among all confirmed binders from the competition'],
-              ].map(([n, l]) => (
-                <div key={n} className="card">
-                  <p className="text-2xl font-semibold tracking-tight text-clay">{n}</p>
-                  <p className="prose-body mt-1.5 text-[13px]">{l}</p>
-                </div>
-              ))}
-            </div>
-            <p className="mt-5 max-w-3xl text-[13px] leading-relaxed text-sand/55">
-              Competitor values in that ranking were measured by surface plasmon resonance while
-              this one was measured by bio-layer interferometry, so the comparison spans two
-              methods. Results are published by{' '}
-              <a className="link" href="https://steamulater.com/pdfa" target="_blank" rel="noreferrer noopener">
-                STEAMulater
-              </a>
+              A design only counts once someone has measured it. What PDFA has measured so far,
+              and what it does not claim, is set out on the{' '}
+              <Link className="link" href="/impact">
+                impact page
+              </Link>
               .
             </p>
           </Reveal>

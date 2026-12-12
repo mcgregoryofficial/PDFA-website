@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState } from 'react';
-import Structure2D, { type TraceChain } from './Structure2D';
+import Structure2D, { traceFromPdb, type TraceChain } from './Structure2D';
 import { asset } from '@/lib/paths';
 
 type Style = 'cartoon' | 'surface' | 'stick' | 'sphere';
@@ -119,10 +119,29 @@ export default function StructureViewer({ pdb, height = 440 }: { pdb: string; he
         setChains(d.chains.map((c) => c.id).sort());
         setState('ready');
       })
-      .catch((e) => {
+      .catch(() => {
+        // No pre-built trace: this structure came from the live library. Derive the backbone
+        // from the full coordinates instead.
         if (dead) return;
-        setMessage(e instanceof Error ? e.message : 'The structure could not be loaded.');
-        setState('error');
+        return fetch(`https://files.rcsb.org/download/${pdb}.pdb`)
+          .then((r) => {
+            if (!r.ok) throw new Error(`The PDB server returned ${r.status} for ${pdb}.`);
+            return r.text();
+          })
+          .then((t) => {
+            if (dead) return;
+            const chains = traceFromPdb(t);
+            if (chains.length === 0) throw new Error(`No protein backbone found in ${pdb}.`);
+            setText(t);
+            setTrace(chains);
+            setChains(chains.map((c) => c.id).sort());
+            setState('ready');
+          })
+          .catch((e) => {
+            if (dead) return;
+            setMessage(e instanceof Error ? e.message : 'The structure could not be loaded.');
+            setState('error');
+          });
       });
     return () => {
       dead = true;

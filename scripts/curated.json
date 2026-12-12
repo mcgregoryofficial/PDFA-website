@@ -1,0 +1,335 @@
+[
+ {
+  "pdb": "3MWP",
+  "name": "Lassa virus nucleoprotein",
+  "disease": "Lassa fever",
+  "category": "lassa",
+  "scope": "endemic",
+  "function": "Encapsidates the viral RNA genome and also carries an exonuclease activity that degrades double-stranded RNA, helping the virus suppress the host interferon response.",
+  "africa": "Lassa fever is endemic in West Africa, with Nigeria reporting the largest confirmed outbreaks. NP is a leading target for antivirals and diagnostics."
+ },
+ {
+  "pdb": "5VK2",
+  "name": "Lassa virus glycoprotein complex (with neutralising antibody 37.7H)",
+  "disease": "Lassa fever",
+  "category": "lassa",
+  "scope": "endemic",
+  "function": "The GP complex is the only protein on the virion surface and the sole target of neutralising antibodies; it mediates receptor binding and membrane fusion.",
+  "africa": "The prefusion GP complex is the central antigen for Lassa vaccine design \u2014 directly relevant to West African outbreak control."
+ },
+ {
+  "pdb": "7PUY",
+  "name": "Lassa virus spike complex (cryo-EM)",
+  "disease": "Lassa fever",
+  "category": "lassa",
+  "scope": "endemic",
+  "function": "A membrane-soluble form of the trimeric spike, resolved by cryo-electron microscopy in a C3-symmetric map.",
+  "africa": "Gives the trimeric architecture that immunogen and binder design work builds on."
+ },
+ {
+  "pdb": "1VSG",
+  "name": "Trypanosoma brucei variant surface glycoprotein (MITat 1.2)",
+  "disease": "African trypanosomiasis",
+  "category": "hat",
+  "scope": "endemic",
+  "function": "Forms a dense coat over the parasite surface. The parasite periodically switches which VSG gene it expresses, so the host antibody response is always one step behind.",
+  "africa": "Human African trypanosomiasis (sleeping sickness) is confined to sub-Saharan Africa. Antigenic variation through VSG is why no vaccine exists."
+ },
+ {
+  "pdb": "2WOW",
+  "name": "Trypanothione reductase",
+  "disease": "African trypanosomiasis",
+  "category": "hat",
+  "scope": "endemic",
+  "function": "Keeps trypanothione reduced, the parasite's substitute for the glutathione system. Humans use glutathione reductase instead, so the enzyme differs enough to be druggable.",
+  "africa": "A classic selective drug target for sleeping sickness, where current treatments are toxic and hard to deliver."
+ },
+ {
+  "pdb": "2P86",
+  "name": "Rhodesain (cathepsin L-like cysteine protease)",
+  "disease": "African trypanosomiasis",
+  "category": "hat",
+  "scope": "endemic",
+  "function": "The major cysteine protease of T. brucei rhodesiense; involved in nutrient acquisition and in crossing the blood-brain barrier.",
+  "africa": "T. b. rhodesiense causes the acute East African form of sleeping sickness. Rhodesain inhibitors are an active drug-discovery route."
+ },
+ {
+  "pdb": "1ENY",
+  "name": "InhA \u2014 enoyl-ACP reductase",
+  "disease": "Tuberculosis",
+  "category": "tb",
+  "scope": "global-high-burden",
+  "function": "Extends fatty acids in mycolic acid synthesis, building the mycobacterial cell wall. It is the target activated by the front-line drug isoniazid.",
+  "africa": "Africa carries a large share of the global TB burden, with drug resistance concentrated in high-HIV-prevalence settings."
+ },
+ {
+  "pdb": "4TZK",
+  "name": "InhA with a direct (non-isoniazid) inhibitor",
+  "disease": "Tuberculosis",
+  "category": "tb",
+  "scope": "global-high-burden",
+  "function": "Shows InhA bound to an inhibitor that does not need activation by KatG \u2014 a route around the commonest isoniazid-resistance mechanism.",
+  "africa": "Directly relevant to isoniazid-resistant TB, a growing problem across the continent."
+ },
+ {
+  "pdb": "1SJ2",
+  "name": "KatG catalase-peroxidase",
+  "disease": "Tuberculosis",
+  "category": "tb",
+  "scope": "global-high-burden",
+  "function": "Converts isoniazid from a prodrug into its active form. Mutations here are the most common cause of isoniazid resistance.",
+  "africa": "Explains the majority of isoniazid resistance seen in African TB isolates."
+ },
+ {
+  "pdb": "4P8C",
+  "name": "DprE1 \u2014 decaprenylphosphoryl-beta-D-ribose oxidase",
+  "disease": "Tuberculosis",
+  "category": "tb",
+  "scope": "global-high-burden",
+  "function": "An essential enzyme in arabinan biosynthesis for the mycobacterial cell wall, and one of the most chemically vulnerable targets in the organism.",
+  "africa": "A priority target for new TB regimens that shorten treatment."
+ },
+ {
+  "pdb": "1U9N",
+  "name": "EthR transcriptional repressor",
+  "disease": "Tuberculosis / leprosy",
+  "category": "tb",
+  "scope": "global-high-burden",
+  "function": "Represses the activation of the second-line drug ethionamide. Blocking EthR boosts ethionamide potency.",
+  "africa": "Relevant to both drug-resistant TB and leprosy, which remains present in several African countries."
+ },
+ {
+  "pdb": "1HSG",
+  "name": "HIV-1 protease with indinavir",
+  "disease": "HIV/AIDS",
+  "category": "hiv",
+  "scope": "global-high-burden",
+  "function": "Cuts the viral Gag-Pol polyprotein into functional proteins. Without it, released particles are immature and non-infectious.",
+  "africa": "Sub-Saharan Africa carries the largest share of the global HIV burden; protease inhibitors are a mainstay of second-line therapy."
+ },
+ {
+  "pdb": "1DLO",
+  "name": "HIV-1 reverse transcriptase (unliganded)",
+  "disease": "HIV/AIDS",
+  "category": "hiv",
+  "scope": "global-high-burden",
+  "function": "Copies the viral RNA genome into DNA. It is the target of both the NRTI and NNRTI drug classes.",
+  "africa": "Reverse transcriptase inhibitors form the backbone of first-line HIV therapy across Africa."
+ },
+ {
+  "pdb": "4TVP",
+  "name": "HIV-1 Env trimer (BG505 SOSIP.664) with antibodies PGT122 and 35O22",
+  "disease": "HIV/AIDS",
+  "category": "hiv",
+  "scope": "global-high-burden",
+  "function": "The prefusion-stabilised envelope trimer \u2014 the only target available to neutralising antibodies on the virion surface.",
+  "africa": "The BG505 sequence came from an infant in Kenya, and the trimer underpins much current HIV vaccine design."
+ },
+ {
+  "pdb": "5U1C",
+  "name": "HIV-1 strand-transfer complex intasome",
+  "disease": "HIV/AIDS",
+  "category": "hiv",
+  "scope": "global-high-burden",
+  "function": "Integrase bound to viral and host DNA, captured mid-reaction. This is what integrase strand-transfer inhibitors such as dolutegravir block.",
+  "africa": "Dolutegravir-based regimens are now first-line across much of Africa."
+ },
+ {
+  "pdb": "5JQ3",
+  "name": "Ebola virus glycoprotein",
+  "disease": "Ebola virus disease",
+  "category": "ebola",
+  "scope": "endemic",
+  "function": "The sole surface glycoprotein, responsible for attachment and fusion, and the target of approved monoclonal antibody therapies.",
+  "africa": "Ebola outbreaks have recurred in Central and West Africa; GP is the antigen in approved vaccines and antibody treatments."
+ },
+ {
+  "pdb": "3FKE",
+  "name": "Ebola VP35 interferon inhibitory domain",
+  "disease": "Ebola virus disease",
+  "category": "ebola",
+  "scope": "endemic",
+  "function": "Sequesters double-stranded RNA to block the host interferon response, a principal reason the virus replicates so rapidly early in infection.",
+  "africa": "An antiviral target that aims at the virus's immune-evasion machinery rather than its entry."
+ },
+ {
+  "pdb": "4LDB",
+  "name": "Ebola VP40 matrix protein (dimer)",
+  "disease": "Ebola virus disease",
+  "category": "ebola",
+  "scope": "endemic",
+  "function": "Drives assembly and budding of new virions, adopting different oligomeric forms for different jobs in the life cycle.",
+  "africa": "VP40 is essential for particle formation, making it a target for blocking viral spread."
+ },
+ {
+  "pdb": "5UQY",
+  "name": "Marburg-family filovirus GP with human survivor antibody MR78",
+  "disease": "Marburg virus disease",
+  "category": "ebola",
+  "scope": "endemic",
+  "function": "Shows how an antibody from a human survivor engages the glycoprotein's receptor-binding site.",
+  "africa": "Marburg outbreaks have occurred in Angola, Uganda, Ghana, Equatorial Guinea, Tanzania and Rwanda."
+ },
+ {
+  "pdb": "1Z40",
+  "name": "Apical membrane antigen 1 (AMA1)",
+  "disease": "Malaria",
+  "category": "malaria",
+  "scope": "endemic",
+  "function": "Essential for the merozoite to invade red blood cells, forming part of the tight junction the parasite pulls itself through.",
+  "africa": "Africa accounts for the overwhelming majority of global malaria deaths. AMA1 is a long-standing blood-stage vaccine candidate."
+ },
+ {
+  "pdb": "4U0Q",
+  "name": "PfRH5 bound to its human receptor basigin",
+  "disease": "Malaria",
+  "category": "malaria",
+  "scope": "endemic",
+  "function": "The RH5-basigin interaction is strictly required for red cell invasion and, unusually for a malaria antigen, is not very variable.",
+  "africa": "Low sequence diversity makes RH5 one of the most promising blood-stage vaccine targets for African strains."
+ },
+ {
+  "pdb": "4WAT",
+  "name": "PfRH5 alone",
+  "disease": "Malaria",
+  "category": "malaria",
+  "scope": "endemic",
+  "function": "The unbound form of the essential invasion ligand, revealing its distinctive elongated helical fold.",
+  "africa": "The free structure guides immunogen engineering for RH5-based vaccines."
+ },
+ {
+  "pdb": "1J3I",
+  "name": "Bifunctional DHFR-TS with WR99210",
+  "disease": "Malaria",
+  "category": "malaria",
+  "scope": "endemic",
+  "function": "Supplies the thymidine needed for DNA synthesis. It is the target of pyrimethamine, and point mutations here cause resistance.",
+  "africa": "Pyrimethamine resistance is widespread in African P. falciparum, which is why this structure matters for next-generation antifolates."
+ },
+ {
+  "pdb": "1LDG",
+  "name": "P. falciparum lactate dehydrogenase",
+  "disease": "Malaria",
+  "category": "malaria",
+  "scope": "endemic",
+  "function": "The parasite depends almost entirely on glycolysis in red cells, so its LDH is both essential and abundant.",
+  "africa": "PfLDH is the antigen detected by many rapid diagnostic tests used across African clinics."
+ },
+ {
+  "pdb": "1SME",
+  "name": "Plasmepsin II with pepstatin A",
+  "disease": "Malaria",
+  "category": "malaria",
+  "scope": "endemic",
+  "function": "An aspartic protease that degrades host haemoglobin in the parasite's food vacuole to supply amino acids.",
+  "africa": "Haemoglobin degradation is a validated chemotherapeutic pressure point in falciparum malaria."
+ },
+ {
+  "pdb": "6E63",
+  "name": "Pfs48/45 with transmission-blocking antibody TB31F",
+  "disease": "Malaria",
+  "category": "malaria",
+  "scope": "endemic",
+  "function": "A sexual-stage surface protein needed for fertilisation in the mosquito midgut. Antibodies against it stop transmission rather than disease.",
+  "africa": "Transmission-blocking vaccines are central to malaria elimination strategies in high-transmission African settings."
+ },
+ {
+  "pdb": "3VDJ",
+  "name": "Circumsporozoite protein alphaTSR domain (native)",
+  "disease": "Malaria",
+  "category": "malaria",
+  "scope": "endemic",
+  "function": "The dominant surface protein of the sporozoite injected by the mosquito, and the basis of the RTS,S and R21 vaccines.",
+  "africa": "RTS,S/AS01 and R21/Matrix-M are being rolled out in African countries; CSP is their antigen."
+ },
+ {
+  "pdb": "6B0S",
+  "name": "Circumsporozoite protein alphaTSR domain with antibody 1710",
+  "disease": "Malaria",
+  "category": "malaria",
+  "scope": "endemic",
+  "function": "Shows a human antibody engaging the conserved C-terminal domain of CSP.",
+  "africa": "Informs efforts to improve on the modest and waning efficacy of current CSP-based vaccines."
+ },
+ {
+  "pdb": "2V6O",
+  "name": "Thioredoxin glutathione reductase (SmTGR)",
+  "disease": "Schistosomiasis",
+  "category": "schisto",
+  "scope": "endemic",
+  "function": "A single enzyme that replaces two separate host systems for redox defence, so the parasite cannot survive without it.",
+  "africa": "Schistosomiasis affects more people in sub-Saharan Africa than anywhere else, and praziquantel is effectively the only drug \u2014 making new targets urgent."
+ },
+ {
+  "pdb": "1VYF",
+  "name": "Sm14 fatty acid binding protein with oleic acid",
+  "disease": "Schistosomiasis",
+  "category": "schisto",
+  "scope": "endemic",
+  "function": "The parasite cannot synthesise its own fatty acids and must capture them from the host; Sm14 does that transport job.",
+  "africa": "Sm14 is one of the few schistosomiasis vaccine candidates to have reached clinical trials."
+ },
+ {
+  "pdb": "1E7W",
+  "name": "Pteridine reductase 1 (PTR1)",
+  "disease": "Leishmaniasis",
+  "category": "ntd",
+  "scope": "endemic",
+  "function": "Provides a bypass route for folate metabolism, which is why antifolates alone fail against these parasites.",
+  "africa": "Visceral leishmaniasis is endemic in East Africa, especially Sudan, South Sudan, Ethiopia and Kenya."
+ },
+ {
+  "pdb": "1XTC",
+  "name": "Cholera toxin",
+  "disease": "Cholera",
+  "category": "ntd",
+  "scope": "global-high-burden",
+  "function": "An AB5 toxin: the B subunits bind gut cell surfaces and deliver the A subunit, which locks adenylate cyclase on and causes massive fluid loss.",
+  "africa": "Cholera outbreaks remain frequent across the continent, particularly where water and sanitation infrastructure is disrupted."
+ },
+ {
+  "pdb": "3KVD",
+  "name": "Factor H binding protein (fHbp)",
+  "disease": "Meningococcal meningitis",
+  "category": "ntd",
+  "scope": "endemic",
+  "function": "Recruits human complement factor H to the bacterial surface, letting the organism evade complement killing.",
+  "africa": "The African meningitis belt stretches from Senegal to Ethiopia; fHbp is a component of meningococcal B vaccines."
+ },
+ {
+  "pdb": "6IW4",
+  "name": "Yellow fever virus 17D envelope protein E (prefusion)",
+  "disease": "Yellow fever",
+  "category": "ntd",
+  "scope": "endemic",
+  "function": "The envelope protein mediates receptor binding and fusion, and carries the epitopes targeted by vaccine-induced immunity.",
+  "africa": "Yellow fever is endemic across tropical Africa, with recurrent urban outbreaks including in Nigeria and Angola."
+ },
+ {
+  "pdb": "3VTT",
+  "name": "Dengue virus 3 envelope protein domain III",
+  "disease": "Dengue",
+  "category": "ntd",
+  "scope": "global-high-burden",
+  "function": "Domain III carries type-specific neutralising epitopes and is the part of E most often used in subunit vaccine work.",
+  "africa": "Dengue is increasingly reported across African cities and is frequently misdiagnosed as malaria."
+ },
+ {
+  "pdb": "2HBS",
+  "name": "Deoxyhaemoglobin S (sickle haemoglobin)",
+  "disease": "Sickle cell disease",
+  "category": "genetic",
+  "scope": "endemic",
+  "function": "A single amino-acid change puts a hydrophobic valine on the surface, letting deoxygenated molecules polymerise into fibres that deform the red cell.",
+  "africa": "Nigeria has the largest sickle cell disease population in the world; the trait persists because it confers partial protection against malaria."
+ },
+ {
+  "pdb": "1QKI",
+  "name": "Glucose-6-phosphate dehydrogenase (Canton variant)",
+  "disease": "G6PD deficiency",
+  "category": "genetic",
+  "scope": "endemic",
+  "function": "The first enzyme of the pentose phosphate pathway and the red cell's only source of NADPH for protection against oxidative stress.",
+  "africa": "G6PD deficiency is common across Africa and determines who can safely receive primaquine and tafenoquine for malaria."
+ }
+]
